@@ -1,8 +1,24 @@
 {
   "app": "Event Metadata Monitor",
-  "latest": "2.0.2",
+  "latest": "2.0.3",
   "releases_page": "https://github.com/namtpham/event-metadata-monitor-app/releases",
   "releases": [
+    {
+      "version": "2.0.3",
+      "date": "2026-12-18",
+      "notes": [
+        "Steadier under heavy load: the connection keeps reading the camera while the app is busy",
+        "RTP loss counts only the packets really missing from what the app receives",
+        "About and the update check show the day the version was built; they showed the day you opened the app",
+        "debug.log records every 10 s what each stage of the data path did, so a bug report shows whether anything was lost"
+      ],
+      "download": {
+        "name": "EventMetadataMonitor_2.0.3_20261218.zip",
+        "size": 128488780,
+        "url": "https://github.com/namtpham/event-metadata-monitor-app/releases/download/v2.0.3/EventMetadataMonitor_2.0.3_20261218.zip",
+        "sha256": "38f2134ee581ea73cc0ae3bb2dffd5aa046433c019f6ee1e736d01c0eaefaaea"
+      }
+    },
     {
       "version": "2.0.2",
       "date": "2026-10-14",
