@@ -1,0 +1,8 @@
+{
+  "2.0.3": [
+    "Steadier under heavy load: the connection keeps reading the camera while the app is busy",
+    "RTP loss counts only the packets really missing from what the app receives",
+    "About and the update check show the day the version was built; they showed the day you opened the app",
+    "debug.log records every 10 s what each stage of the data path did, so a bug report shows whether anything was lost"
+  ]
+}
